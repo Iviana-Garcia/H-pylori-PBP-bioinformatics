@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Molecular dynamics
+*.xtc
+*.trr
+*.edr
+*.tpr
+*.cpt
+*.log
+
+# Molecular docking outputs
+*.pdbqt
+*.dlg
+
+# Temporary files
+*.tmp
+*.bak
+
+# Large datasets
+*.fasta
+*.fastq
+*.gz
